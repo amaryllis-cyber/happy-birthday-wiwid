@@ -15,7 +15,7 @@
     <div id="page-pin" class="page active">
         <div class="pin-box">
             <div class="pin-title">Birthday Access</div>
-            <p class="pin-desc">Masukkan PIN untuk membuka akses.<br>Pikirkan baik-baik — kemungkinan password-nya adalah tanggal lahir kamu (DDMMYY)!</p>
+            <p class="pin-desc">Masukkan PIN untuk membuka akses.<br>Pikirkan baik-baik — wkwkwk coba tebak!</p>
             <div class="pin-dots" id="pinDots">
                 <span class="dot"></span><span class="dot"></span><span class="dot"></span>
                 <span class="dot"></span><span class="dot"></span><span class="dot"></span>
@@ -52,7 +52,7 @@
                 <small style="font-style:italic; margin-top:4px;">Tap to reveal</small>
             </div>
             <div class="reveal-photo-box" id="revealPhotoBox">
-                <img src="wiwid.jpg" alt="Wiwid">
+                <img src="wiwid.jpeg" alt="Wiwid">
                 <div class="moment-caption">✨ Beautiful Moment ✨</div>
             </div>
         </div>
@@ -60,16 +60,19 @@
         <button class="btn-pill" id="btnNextCake" style="display:none;" onclick="goToPage('page-cake')">Click untuk melihat kejutan</button>
     </div>
 
-    <!-- PAGE 3: CAKE & CONFETTI -->
+        <!-- PAGE 3: CAKE & CONFETTI -->
     <div id="page-cake" class="page">
         <div class="top-bar"><button class="btn-back" onclick="goToPage('page-reveal')">← Back</button></div>
         <div class="confetti-container" id="confettiContainer"></div>
         <div class="cake-wrapper">
             <div class="cake">
                 <div class="candle"><div class="flame"></div></div>
-                <div class="icing"></div>
-                <div class="layer-top"></div>
-                <div class="layer-bottom"></div>
+                <div class="icing-white"></div>
+                <div class="layer-3"></div>
+                <div class="cream-2"></div>
+                <div class="layer-2"></div>
+                <div class="cream-1"></div>
+                <div class="layer-1"></div>
                 <div class="plate"></div>
             </div>
             <div class="cake-text">Happy Birthday</div>
@@ -77,13 +80,16 @@
         <button class="btn-pill" onclick="goToPage('page-calendar')">Click untuk melihat sesuatu</button>
     </div>
 
-    <!-- PAGE 4: CALENDAR -->
+
+        <!-- PAGE 4 & 5 GABUNGAN: CALENDAR + COLLAGE & MENU UTAMA -->
     <div id="page-calendar" class="page">
         <div class="cal-header-row">
             <button class="btn-back" onclick="goToPage('page-cake')">← Back</button>
             <div class="bday-girl-tag">BIRTHDAY GIRL</div>
         </div>
-        <div class="cal-paper">
+
+        <!-- Bagian Atas: Kalender -->
+        <div class="cal-paper" style="margin-bottom: 22px;">
             <div class="cal-top-banner">
                 <div class="cal-month">December</div>
                 <div class="cal-year">2010</div>
@@ -103,62 +109,56 @@
             </div>
             <div class="quote-box">"If you want it to be,<br>it's meant to be."</div>
         </div>
-        <button class="btn-pill" onclick="goToPage('page-hub')">Lanjut ke Kejutan Utama →</button>
-    </div>
 
-    <!-- PAGE 5: HUB / COLLAGE -->
-    <div id="page-hub" class="page">
-        <div class="top-bar"><button class="btn-back" onclick="goToPage('page-calendar')">← Back</button></div>
+        <!-- Bagian Bawah: Langsung Foto Kolase & Menu Utama -->
         <div class="collage-card">
             <img src="wiwid1.jpeg" alt="Foto 1">
             <img src="wiwid2.jpeg" alt="Foto 2">
             <div class="poll-row">
                 <button class="poll-btn" onclick="selectPoll(this)">I kind of</button>
                 <button class="poll-btn" onclick="selectPoll(this)">sort of</button>
-                <button class="poll-btn" onclick="selectPoll(this)">really</button>
+                <button class="poll-btn selected" onclick="selectPoll(this)">really</button>
             </div>
         </div>
+
         <div class="menu-buttons">
             <button class="menu-btn" onclick="goToPage('page-music')">🎵 Listen to Music!</button>
             <button class="menu-btn" onclick="goToPage('page-envelope')">💌 Open Card</button>
             <button class="menu-btn" onclick="goToPage('page-games')">🎮 Mini Game</button>
         </div>
+
         <div class="hub-banner">
             Happy Birthday<br>For u❤️
             <div class="game-fab" onclick="goToPage('page-games')">🎮</div>
         </div>
     </div>
 
-    <!-- PAGE 6: MUSIC PLAYER -->
+        <!-- PAGE 6: MUSIC PLAYER -->
     <div id="page-music" class="page">
-        <div class="top-bar"><button class="btn-back" onclick="goToPage('page-hub')">← Back</button></div>
-        <div class="spotify-card">
-            <div class="album-art">
-                <img src="wiwid.jpg" alt="Album">
+        <div class="top-bar"><button class="btn-back" onclick="goToPage('page-calendar')">← Back</button></div>
+        <div class="spotify-card" style="padding: 16px;">
+            <div class="album-art" style="height: 270px; margin-bottom: 14px;">
+                <img src="wiwid.jpeg" alt="Wiwid Nismara">
                 <div class="spotify-badge">ılılı</div>
             </div>
-            <div style="font-size:0.75rem; color:#ccc; margin-bottom:4px;">📱 iPhone</div>
-            <div class="song-title">Beranjak Dewasa</div>
-            <div class="song-artist">Nadin Amizah ✅</div>
-            <div class="progress-bar"><div class="progress-fill"></div></div>
-            <div class="time-row"><span>0:25</span><span>-3:15</span></div>
-            <div class="controls">
-                <span>⏮</span>
-                <div class="play-btn" id="playBtn" onclick="toggleAudio()">▶</div>
-                <span>⏭</span>
-            </div>
-            <audio id="bgMusic" src="lagu.mp3"></audio>
+            <div style="font-size: 0.78rem; color: #d8c2ca; margin-bottom: 8px; text-align: left;">📱 iPhone • Klik tombol Play hijau di bawah:</div>
+            <iframe style="border-radius:12px;" 
+                src="https://open.spotify.com/embed/track/2rGGLCSkv9ISfH64KSYFBj?si=e92053ebfb76407d" 
+                width="100%" height="80" frameBorder="0" allowfullscreen="" 
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy">
+            </iframe>
+
         </div>
     </div>
 
     <!-- PAGE 7: ENVELOPE & LETTER -->
     <div id="page-envelope" class="page">
-        <div class="top-bar"><button class="btn-back" onclick="goToPage('page-hub')">← Back</button></div>
+        <div class="top-bar"><button class="btn-back" onclick="goToPage('page-calender')">← Back</button></div>
         <div class="envelope-wrapper" id="envelopeBox" onclick="openLetter()">
             <div class="envelope"><div class="wax-seal">💌</div></div>
             <p style="color:white; font-style:italic; font-size:0.9rem;">Click the envelope to open your letter</p>
         </div>
-        <div class="letter-paper" id="letterPaper">
+                <div class="letter-paper" id="letterPaper">
             <button class="close-letter" onclick="closeLetter()">✕</button>
             <div class="letter-title">A Letter For You</div>
             <div class="letter-date">December 20, 2010</div>
@@ -166,65 +166,91 @@
                 <strong>happy birthday wiwiddd!! 🎉</strong><br><br>
                 semoga panjang umur, sehat selalu, dan semoga di umur yang sekarang makin banyak hal baik yang dateng ke kamu. semoga semua yang kamu pengenin bisa tercapai yaa.<br><br>
                 btw, seneng banget bisa kenal kamu dari awal masuk SMA. makasih udah jadi temen pertama aku waktu itu WKWK. semoga kita bisa temenan terus sampai nanti, pokoknya have a great day, wid!! 💖
-                <div class="letter-quote-box">"From the small steps you take, courage grows that isn't always visible."</div>
+
+                <div class="letter-quote-box">
+                    <span style="font-size:1.4rem; color:#e598b5; display:block; text-align:left; line-height:0.5;">“</span>
+                    May your days be filled with sunshine, your heart with joy, and your path with endless possibilities.
+                </div>
+
+                <p style="margin-top:16px;">
+                    Take care of yourself, enjoy every moment, and never forget how special you are.
+                </p>
+
+                <div style="border-top: 1px solid #f0e4e8; margin-top: 22px; padding-top: 16px; text-align: right; font-family: 'Playfair Display', serif; font-style: italic; color: #6e4754;">
+                    <div>With friend and warmest regards,</div>
+                    <div style="font-size: 1.15rem; font-weight: 700; color: #b56584; margin-top: 6px;">Your Friend</div>
+                    <div style="font-size: 0.78rem; color: #9c7a86; margin-top: 4px;">Your First High School Bestie ♡</div>
+                </div>
             </div>
         </div>
-    </div>
 
-    <!-- PAGE 8: BIRTHDAY GAMES -->
+        <!-- PAGE 8: MENU 3 BIRTHDAY GAMES -->
     <div id="page-games" class="page">
-        <div class="top-bar"><button class="btn-back" onclick="goToPage('page-hub')">← Back</button></div>
-        <h2 style="color:#4a2c36; margin-bottom:4px;">Birthday Game</h2>
+        <div class="top-bar"><button class="btn-back" style="color:#4a2c36; border-color:#4a2c36;" onclick="goToPage('page-calendar')">← Back</button></div>
+        <h2 style="color:#3d1e29; font-size:1.5rem; margin-bottom:4px;">Birthday Game</h2>
         <p style="font-size:0.82rem; color:#6e4754;">Pilih game favoritmu dan nikmati keseruannya!</p>
 
-        <div class="game-card">
-            <div class="game-icon-circle">🎂</div>
-            <h4>Cake Catcher</h4>
-    <!-- PAGE 8: BIRTHDAY GAMES MENU -->
-    <div id="page-games" class="page">
-        <div class="top-bar"><button class="btn-back" onclick="goToPage('page-hub')">← Back</button></div>
-        <h2 style="color:#4a2c36; margin-bottom:4px;">Birthday Game</h2>
-        <p style="font-size:0.82rem; color:#6e4754;">Pilih game favoritmu dan nikmati keseruannya!</p>
-
-        <div class="game-card">
-            <div class="game-icon-circle">🎂</div>
-            <h4>Cake Catcher</h4>
-            <p style="font-size:0.78rem; color:#777; margin-top:4px;">Tangkap kue ulang tahun dan hindari bom!</p>
-            <button class="btn-play-game" onclick="goToPage('page-catcher-intro')">Main Sekarang</button>
+        <div class="game-item">
+            <div class="game-circle">🎂</div>
+            <h4 style="color:#3d1e29;">Cake Catcher</h4>
+            <button class="btn-game-pill" onclick="goToPage('page-catcher-intro')">Main Sekarang</button>
         </div>
 
-        <div class="game-card">
-            <div class="game-icon-circle">🏮</div>
-            <h4>Wish Lantern</h4>
-            <p style="font-size:0.78rem; color:#777; margin-top:4px;">Tulis harapanmu di umur yang baru dan terbangkan!</p>
-            <button class="btn-play-game" onclick="openLanternWish()">Main Sekarang</button>
+        <div class="game-item">
+            <div class="game-circle">🏮</div>
+            <h4 style="color:#3d1e29;">Wish Lantern</h4>
+            <button class="btn-game-pill" onclick="goToPage('page-lantern')">Main Sekarang</button>
+        </div>
+
+        <div class="game-item">
+            <div class="game-circle">🃏</div>
+            <h4 style="color:#3d1e29;">Memory Match</h4>
+            <button class="btn-game-pill" onclick="startMemoryGame()">Main Sekarang</button>
         </div>
     </div>
 
-    <!-- PAGE 9: CAKE CATCHER INTRO -->
+    <!-- GAME 1A: CAKE CATCHER INTRO -->
     <div id="page-catcher-intro" class="page" style="background:#ffd6e7; justify-content:space-between; text-align:center;">
         <div class="top-bar"><button class="btn-back" style="color:#4a2c36; border-color:#4a2c36;" onclick="goToPage('page-games')">← Back</button></div>
         <div style="margin:auto 0;">
-            <div style="font-family:'Playfair Display', serif; font-style:italic; font-size:1.5rem; font-weight:700; color:#4a2c36; margin-bottom:12px;">🎉 Birthday Cake Catcher 🎉</div>
+            <div style="font-family:'Playfair Display', serif; font-style:italic; font-size:1.45rem; font-weight:700; color:#4a2c36; margin-bottom:12px;">🎉 Birthday Cake Catcher 🎉</div>
             <p style="font-family:'Playfair Display', serif; font-style:italic; font-size:0.88rem; color:#6e4754; line-height:1.5; margin-bottom:28px;">Tangkap sebanyak mungkin kue ulang tahun!<br>Hindari bom yang jatuh!</p>
-            <button onclick="startRealCatcher()" style="background:linear-gradient(135deg, #c94b82, #6e1e42); color:white; border:none; padding:12px 32px; border-radius:25px; font-weight:700; font-size:0.95rem; cursor:pointer; box-shadow:0 8px 20px rgba(110,30,66,0.3);">Mulai Main</button>
+            <button class="btn-game-pill" style="padding:12px 34px; font-size:0.95rem;" onclick="startRealCatcher()">Mulai Main</button>
         </div>
         <div></div>
     </div>
 
-    <!-- PAGE 10: CAKE CATCHER PLAYGROUND -->
+    <!-- GAME 1B: CAKE CATCHER PLAYGROUND -->
     <div id="page-catcher-play" class="page" style="background:#ffd6e7; padding-bottom:15px;">
         <div class="top-bar"><button class="btn-back" style="color:#4a2c36; border-color:#4a2c36;" onclick="stopCatcher(); goToPage('page-catcher-intro')">← Back</button></div>
         <div style="width:100%; display:flex; justify-content:space-around; font-family:'Playfair Display', serif; font-style:italic; font-weight:700; color:#4a2c36; margin-bottom:10px;">
             <div>🎂 Skor: <span id="realScore">0</span></div>
             <div>❤️ Nyawa: <span id="realLives">3</span></div>
         </div>
-        <div id="playfield" style="width:100%; height:520px; position:relative; overflow:hidden; touch-action:none;">
-            <div id="basket" style="width:65px; height:45px; border:5px solid #4a152c; position:absolute; bottom:15px; left:135px; border-radius:4px;"></div>
+        <div id="playfield" style="width:100%; flex:1; min-height:480px; position:relative; overflow:hidden; touch-action:none;">
+            <div id="basket" style="width:65px; height:45px; border:5px solid #4a152c; position:absolute; bottom:20px; left:135px; border-radius:4px;"></div>
         </div>
     </div>
 
+    <!-- GAME 2: WISH LANTERN -->
+    <div id="page-lantern" class="page" style="background:linear-gradient(180deg, #2c1e38 0%, #5c3a58 100%); color:white; text-align:center;">
+        <div class="top-bar"><button class="btn-back" onclick="goToPage('page-games')">← Back</button></div>
+        <h3 style="font-family:'Playfair Display', serif; margin:15px 0 8px 0;">🏮 Wish Lantern 🏮</h3>
+        <p style="font-size:0.82rem; color:#f8bbd0; margin-bottom:20px;">Tulis harapan terbaikmu di umur yang baru, lalu terbangkan lampionnya!</p>
+        <input id="wishInput" type="text" placeholder="Ketik harapanmu di sini..." style="width:100%; padding:12px; border-radius:12px; border:none; margin-bottom:12px; text-align:center;">
+        <button class="btn-game-pill" onclick="flyLantern()">Terbangkan Lampion ✨</button>
+        <div id="skyArea" style="width:100%; flex:1; position:relative; overflow:hidden; margin-top:15px;"></div>
+    </div>
+
+    <!-- GAME 3: MEMORY MATCH -->
+    <div id="page-memory" class="page" style="background:#fce4ec; text-align:center;">
+        <div class="top-bar"><button class="btn-back" style="color:#4a2c36; border-color:#4a2c36;" onclick="goToPage('page-games')">← Back</button></div>
+        <h3 style="color:#4a2c36; margin-bottom:6px;">🃏 Birthday Memory Match</h3>
+        <p style="font-size:0.82rem; color:#6e4754;">Cocokkan semua pasangan kartu ulang tahun!</p>
+        <div class="memory-grid" id="memoryGrid"></div>
+    </div>
+
 </div>
-<script src="script.js"></script>
+<script src="script.js?v=final"></script>
 </body>
 </html>
